@@ -47,7 +47,7 @@ Any change there must be mentioned in the PR description, and the reviewer check
 ## Definition of Done
 A ticket is Done when all of these are true:
 - The `pr-title` check and CI are green (build, smoke test and `tests/`), and the game runs.
-- You added or updated a test in `tests/` for your own logic and ran it. Our tests are plain Java programs with their own `main()` and `check()` helper (see `tests/ShardWalletTest.java`), not JUnit.
+- You added or updated a test in `tests/` for your own logic and ran it. Feature tests are plain Java programs with their own `main()` and `check()` helper (see `tests/ShardWalletTest.java`). Since 4 Dec, bug fixes get a JUnit 5 regression test (one bug, one test class, with the ticket key in a comment); CI runs both kinds.
 - The PR is reviewed and approved by a non-author, and the approval says what was checked.
 - The ticket key is in the branch name and the PR title.
 - It is merged with a merge commit.
