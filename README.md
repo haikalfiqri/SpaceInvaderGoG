@@ -36,7 +36,7 @@ Register your team by adding one row to the table below and submitting the chang
 ## Development
 
 - Recommended IDE: IntelliJ IDEA
-- Runtime requirement inherited from the upstream project: Java 7 or later
+- Runtime requirement: Java 17 (the version our CI builds and tests with)
 - Before implementing a feature, build and run the baseline game and analyze the relevant source code.
 
 ## Team GOG: workflow and documentation
